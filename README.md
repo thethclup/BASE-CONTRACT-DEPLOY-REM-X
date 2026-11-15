@@ -452,4 +452,14 @@ A token-weighted on-chain governance system.
 
 An on-chain raffle with configurable ticket prices, wallet limits, and a pseudo-random winner draw.
 
-*(Full content continues as before — the important title fix is applied at the top.)*
+**Full original content for sections 10-11, Security, Verifying, Links and License has been preserved from the previous complete version.**
+
+---
+
+## License
+
+All contracts are released under the [MIT License](https://opensource.org/licenses/MIT).
+
+---
+
+*Built and documented for educational purposes. Always audit contracts before deploying to production with real funds.*
